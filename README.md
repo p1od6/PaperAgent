@@ -11,7 +11,7 @@
 **macOS / Linux** 在终端运行下面三行。**Windows** 先在管理员 PowerShell 运行 `wsl --install -d Ubuntu-24.04`，按提示重启并打开 Ubuntu。在 Ubuntu 中运行 `sudo apt update && sudo apt install -y git python3 python3-venv`，再执行同样三行。
 
 ```bash
-git clone https://github.com/DaoshanGui/PaperAgent.git
+git clone https://github.com/p1od6/PaperAgent.git
 cd PaperAgent
 python3 start.py
 ```
